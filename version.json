@@ -1,16 +1,14 @@
 {
-  "version": "1.5.2",
-  "datum": "2026-11-08",
+  "version": "1.5.3",
+  "datum": "2026-11-30",
   "hinweise": {
     "de": [
-      "Externer Mailserver „nicht auflösbar“, obwohl der Name auf dem Server selbst funktioniert: Scheitert das DNS im Container (etwa weil der Server einen lokalen Resolver nutzt), fragt RedPost jetzt direkt öffentliche DNS-Server und merkt sich die letzte funktionierende Adresse.",
-      "Die Meldung nennt jetzt den genauen Grund (zum Beispiel EAI_AGAIN), und im Container-Log steht, welcher Weg geholfen hat.",
-      "Die Handy-App meldet sich sofort beim Öffnen an und ist damit gleich installierbar."
+      "Der Posteingang meldete einen Serverfehler (500), wenn eine Mail ein Etikett verloren hatte, zum Beispiel weil ein anderes Mailprogramm die Markierung entfernt hat. Der Abgleich der Etiketten funktioniert jetzt auch dann.",
+      "Admins können RedPost jetzt selbst aktualisieren, nicht mehr nur der Inhaber. Organisations-Admins bleiben ausgenommen, weil das Update den ganzen Server betrifft."
     ],
     "en": [
-      "External mail server “cannot be resolved” although the name works on the server itself: if DNS fails inside the container (for example because the server uses a local resolver), RedPost now asks public DNS servers directly and remembers the last working address.",
-      "The message now names the exact reason (for example EAI_AGAIN), and the container log shows which route helped.",
-      "The phone app registers right when it opens and can be installed immediately."
+      "The inbox showed a server error (500) when a message had lost a label, for example because another mail program removed the marker. The label sync now handles that case.",
+      "Admins can now update RedPost themselves, not only the owner. Organisation admins stay excluded because the update affects the whole server."
     ]
   }
 }
