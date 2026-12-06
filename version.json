@@ -1,14 +1,12 @@
 {
-  "version": "1.5.3",
-  "datum": "2026-11-30",
+  "version": "1.5.4",
+  "datum": "2026-12-06",
   "hinweise": {
     "de": [
-      "Der Posteingang meldete einen Serverfehler (500), wenn eine Mail ein Etikett verloren hatte, zum Beispiel weil ein anderes Mailprogramm die Markierung entfernt hat. Der Abgleich der Etiketten funktioniert jetzt auch dann.",
-      "Admins können RedPost jetzt selbst aktualisieren, nicht mehr nur der Inhaber. Organisations-Admins bleiben ausgenommen, weil das Update den ganzen Server betrifft."
+      "Mailserver deaktivieren: Das Entfernen der Domain scheiterte mit der Meldung, es gebe noch ein Postfach, obwohl keines angezeigt wurde. Grund war das versteckte Postmaster-Systemkonto. Es zählt nicht mehr mit und wird mit der Domain entfernt."
     ],
     "en": [
-      "The inbox showed a server error (500) when a message had lost a label, for example because another mail program removed the marker. The label sync now handles that case.",
-      "Admins can now update RedPost themselves, not only the owner. Organisation admins stay excluded because the update affects the whole server."
+      "Turning off the mail server: removing the domain failed with a message that a mailbox still existed although none was shown. The cause was the hidden postmaster system account. It is no longer counted and is removed together with the domain."
     ]
   }
 }
