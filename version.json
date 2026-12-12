@@ -1,16 +1,14 @@
 {
-  "version": "1.6.0",
-  "datum": "2026-12-09",
+  "version": "1.6.1",
+  "datum": "2026-12-12",
   "hinweise": {
     "de": [
-      "Weitere Postfächer wie in Outlook: Verbinde Postfächer bei anderen Anbietern (IMAP/SMTP, zum Beispiel GMX, Gmail oder deinen Hoster) unter Einstellungen > Weitere Postfächer. Du liest und schreibst sie in RedPost, jedes mit eigenem Absender.",
-      "Neu in der Seitenleiste: Wechsel zwischen deinen Postfächern und „Alle Posteingänge“ mit allen Konten auf einmal. Antworten gehen automatisch vom richtigen Konto.",
-      "Die Zugangsdaten werden verschlüsselt gespeichert. Ein Schalter in der Verwaltung kann weitere Postfächer für die ganze Installation abschalten."
+      "Konto löschen: Unter Einstellungen > Konto lässt sich dein RedPost-Konto jetzt mit Passwort-Bestätigung selbst löschen. Danach sind deine angebundenen Adressen wieder frei.",
+      "Weitere Postfächer: Die Adresse, mit der du angemeldet bist, wird beim Anbinden nicht mehr als „schon vergeben“ abgelehnt."
     ],
     "en": [
-      "Additional mailboxes like in Outlook: connect mailboxes from other providers (IMAP/SMTP, for example GMX, Gmail or your host) under Settings > More mailboxes. You read and write them in RedPost, each with its own sender.",
-      "New in the sidebar: switch between your mailboxes and “All inboxes” with every account at once. Replies automatically go out from the right account.",
-      "Credentials are stored encrypted. A switch in the administration can turn additional mailboxes off for the whole installation."
+      "Delete account: under Settings > Account you can now delete your RedPost account yourself after confirming your password. Your connected addresses are free again afterwards.",
+      "Additional mailboxes: the address you are signed in with is no longer rejected as “already in use” when you connect it."
     ]
   }
 }
