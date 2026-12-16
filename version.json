@@ -1,14 +1,12 @@
 {
-  "version": "1.6.1",
-  "datum": "2026-12-12",
+  "version": "1.6.2",
+  "datum": "2026-12-16",
   "hinweise": {
     "de": [
-      "Konto löschen: Unter Einstellungen > Konto lässt sich dein RedPost-Konto jetzt mit Passwort-Bestätigung selbst löschen. Danach sind deine angebundenen Adressen wieder frei.",
-      "Weitere Postfächer: Die Adresse, mit der du angemeldet bist, wird beim Anbinden nicht mehr als „schon vergeben“ abgelehnt."
+      "Fehlerbehebung: Nach einer Neuinstallation zeigte RedPost nach der Anmeldung Fehler 500 („Failed to fetch dynamically imported module“). Im Paket 1.6.1 fehlte eine Datei der Oberfläche (der HTML-Editor für E-Mails). Mit 1.6.2 ist das Paket wieder vollständig, bestehende Installationen aktualisieren sich wie gewohnt."
     ],
     "en": [
-      "Delete account: under Settings > Account you can now delete your RedPost account yourself after confirming your password. Your connected addresses are free again afterwards.",
-      "Additional mailboxes: the address you are signed in with is no longer rejected as “already in use” when you connect it."
+      "Fix: after a fresh install RedPost showed error 500 (“Failed to fetch dynamically imported module”) after signing in. Version 1.6.1 was missing one interface file (the HTML editor for e-mail). Version 1.6.2 ships the complete package; existing installations update as usual."
     ]
   }
 }
